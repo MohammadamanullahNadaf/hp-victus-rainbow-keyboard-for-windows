@@ -1,0 +1,26 @@
+# Logs
+*.log
+
+# Runtime state (current mode, written by RainbowHotkeys)
+rainbow-mode.txt
+
+# Backups and temporary files
+*.bak
+*.tmp
+*~
+
+# Compiled binaries — ignored except the two shipped executables below
+*.exe
+!rainbow.exe
+!RainbowHotkeys.exe
+
+# User-specific backup of the removed Startup shortcut
+Disabled Startup Shortcut/
+
+# OS and editor files
+Thumbs.db
+Desktop.ini
+.DS_Store
+.vscode/
+*.user
+*.suo
